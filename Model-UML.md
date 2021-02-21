@@ -1,0 +1,1 @@
+![](https://github.com/CMPUT301W21T05/KrowdTrialz/blob/main/doc/Model_UML.png)
