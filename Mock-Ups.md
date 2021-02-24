@@ -41,3 +41,9 @@ Elements:
   - Check to ignore beside each name
 
 <img src="https://raw.githubusercontent.com/CMPUT301W21T05/KrowdTrialz/main/doc/mockups/view_contributors.png" width="300px" />
+
+## Welcome Screen
+
+Elements:
+  - Start button
+  - Logo
