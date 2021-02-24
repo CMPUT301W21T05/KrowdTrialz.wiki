@@ -48,3 +48,4 @@ Elements:
   - Start button
   - Logo
 
+<img src="https://raw.githubusercontent.com/CMPUT301W21T05/KrowdTrialz/main/doc/mockups/welcome_screen.png" width="300px" />
