@@ -1,1 +1,44 @@
-Insert images here
+## Experiment Details Screen (non-owner)
+
+Elements:
+  - Owner username (click to see owner profile)
+  - Add trial button [if applicable]
+  - Description, region, minimum trials
+  - Subscribe button
+  - Statistics (quartiles, median, mean, stdev)
+  - Histogram
+  - Plots
+  - Q&A button
+  - View map button
+    * map dialog
+
+![](https://raw.githubusercontent.com/CMPUT301W21T05/KrowdTrialz/main/doc/mockups/experiment_details_non-owner.png)
+
+## Experiment Details Screen (owner)
+
+Elements:
+  - End experiment button
+  - Unpublish button
+  - Generate QR code
+  - View contributors button
+  ...
+  - Add trial button
+  - Description, region, minimum trials [Editable]
+  - Subscribe button
+  - Statistics (quartiles, median, mean, stdev)
+  - Histogram
+  - Plots
+  - Q&A button
+  - View map button
+    * map dialog
+
+![](https://raw.githubusercontent.com/CMPUT301W21T05/KrowdTrialz/main/doc/mockups/experiment_details_owner.png)
+
+
+## View Contributors Page
+
+Elements:
+  - List of contributors
+  - Check to ignore beside each name
+
+![](https://raw.githubusercontent.com/CMPUT301W21T05/KrowdTrialz/main/doc/mockups/view_contributors.png)
