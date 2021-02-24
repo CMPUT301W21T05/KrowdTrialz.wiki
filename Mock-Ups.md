@@ -12,7 +12,7 @@ Elements:
   - View map button
     * map dialog
 
-![](https://raw.githubusercontent.com/CMPUT301W21T05/KrowdTrialz/main/doc/mockups/experiment_details_non-owner.png)
+![](https://raw.githubusercontent.com/CMPUT301W21T05/KrowdTrialz/main/doc/mockups/experiment_details_non-owner.png | width=200)
 
 ## Experiment Details Screen (owner)
 
