@@ -12,7 +12,7 @@ Elements:
   - View map button
     * map dialog
 
-![](https://raw.githubusercontent.com/CMPUT301W21T05/KrowdTrialz/main/doc/mockups/experiment_details_non-owner.png | width=200)
+<img src="https://raw.githubusercontent.com/CMPUT301W21T05/KrowdTrialz/main/doc/mockups/experiment_details_non-owner.png" width="300px" />
 
 ## Experiment Details Screen (owner)
 
@@ -32,8 +32,7 @@ Elements:
   - View map button
     * map dialog
 
-![](https://raw.githubusercontent.com/CMPUT301W21T05/KrowdTrialz/main/doc/mockups/experiment_details_owner.png)
-
+<img src="https://raw.githubusercontent.com/CMPUT301W21T05/KrowdTrialz/main/doc/mockups/experiment_details_owner.png" width="300px" />
 
 ## View Contributors Page
 
@@ -41,4 +40,4 @@ Elements:
   - List of contributors
   - Check to ignore beside each name
 
-![](https://raw.githubusercontent.com/CMPUT301W21T05/KrowdTrialz/main/doc/mockups/view_contributors.png)
+<img src="https://raw.githubusercontent.com/CMPUT301W21T05/KrowdTrialz/main/doc/mockups/view_contributors.png" width="300px" />
