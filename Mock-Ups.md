@@ -57,7 +57,7 @@ Elements:
   - Edit Profile Button
   - Profile Briefing 
 
-*IMAGE TO BE ADDED*
+<img src="https://github.com/CMPUT301W21T05/KrowdTrialz/blob/main/doc/mockups/OwnedExperimentsTab-mockup.png" width="300px" />
 
 ## Edit Owner Profile Fragment screen (From Owned Experiments screen)
 
@@ -66,4 +66,4 @@ Elements:
   - Edit username
   - Edit email
 
-*IMAGE TO BE ADDED*
+<img src="https://github.com/CMPUT301W21T05/KrowdTrialz/blob/main/doc/mockups/EditOwnerProfileFragment-mockup.png" width="300px" />
