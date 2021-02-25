@@ -49,3 +49,21 @@ Elements:
   - Logo
 
 <img src="https://raw.githubusercontent.com/CMPUT301W21T05/KrowdTrialz/main/doc/mockups/welcome_screen.png" width="300px" />
+
+## Owned Experiments screen (Third Tab of Homepage)
+
+Elements:
+  - List of owner's experiments
+  - Edit Profile Button
+  - Profile Briefing 
+
+*IMAGE TO BE ADDED*
+
+## Edit Owner Profile Fragment screen (From Owned Experiments screen)
+
+Elements:
+  - Edit name
+  - Edit username
+  - Edit email
+
+*IMAGE TO BE ADDED*
