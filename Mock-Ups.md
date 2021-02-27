@@ -67,3 +67,27 @@ Elements:
   - Edit email
 
 <img src="https://github.com/CMPUT301W21T05/KrowdTrialz/blob/main/doc/mockups/EditOwnerProfileFragment-mockup.png" width="300px" />
+
+## Question and Answers Page
+
+Elements:
+  - Question list
+  - New question button
+
+<img src="https://github.com/CMPUT301W21T05/KrowdTrialz/blob/main/doc/mockups/Question_And_Answer.png" width="300px" />
+
+## Question Details Page
+
+Elements:
+  - Question and replies
+  - New question button
+
+<img src="https://github.com/CMPUT301W21T05/KrowdTrialz/blob/main/doc/mockups/Question_Details.png" width="300px" />
+
+## Ask Question Page
+
+Elements:
+  - Experiment you are asking question about
+  - Ask question field
+
+<img src="https://github.com/CMPUT301W21T05/KrowdTrialz/blob/main/doc/mockups/Ask_Question.png" width="300px" />
