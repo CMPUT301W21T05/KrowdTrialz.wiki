@@ -91,3 +91,72 @@ Elements:
   - Ask question field
 
 <img src="https://github.com/CMPUT301W21T05/KrowdTrialz/blob/main/doc/mockups/Ask_Question.png" width="300px" />
+
+## Subscribed Experiments Page (tab of homepage)
+
+Elements:
+  - List of subscribed experiments
+  - Experiment description, owner username, and status (ended/open)
+
+<img src="https://github.com/CMPUT301W21T05/KrowdTrialz/blob/main/doc/mockups/subscribed_experiments.png" width="300px" />
+
+## Count Experiment Trial Page
+
+Elements
+  - Location warning dialog (if location required)
+  - Enter count field
+  - Use location checkbox
+  - Enter/cancel button
+  - Generate QR code button
+  - Assign to barcode button
+  - QR code image dialog
+  - download button
+  - Scan QR code button
+
+<img src="https://github.com/CMPUT301W21T05/KrowdTrialz/blob/main/doc/mockups/count_trial.png" width="300px" />
+
+## Binomial Experiment Trial Page
+
+Elements
+  - Location warning dialog (if location required)
+  - Number field for positive result
+  - Number field for negative result
+  - Use location checkbox
+  - Enter/cancel button
+  - Generate QR code button
+  - Assign to barcode button
+  - QR code image dialog
+  - download button
+  - Scan QR code button
+
+<img src="https://github.com/CMPUT301W21T05/KrowdTrialz/blob/main/doc/mockups/binomial_trial.png" width="300px" />
+
+## Non-negative Integer Experiment Trial Page
+
+Elements
+  - Location warning dialog (if location required)
+  - Enter count field
+  - Use location checkbox
+  - Enter/cancel button
+  - Generate QR code button
+  - Assign to barcode button
+  - QR code image dialog
+  - download button
+  - Scan QR code button
+
+<img src="https://github.com/CMPUT301W21T05/KrowdTrialz/blob/main/doc/mockups/integer_trial.png" width="300px" />
+
+## Measurement Experiment Trial Page
+
+Elements
+  - Location warning dialog (if location required)
+  - Enter value field
+  - Use location checkbox
+  - Enter/cancel button
+  - Generate QR code button
+  - Assign to barcode button
+  - QR code image dialog
+  - download button
+  - Scan QR code button
+
+<img src="https://github.com/CMPUT301W21T05/KrowdTrialz/blob/main/doc/mockups/measurement_trial.png" width="300px" />
