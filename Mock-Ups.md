@@ -160,3 +160,43 @@ Elements
   - Scan QR code button
 
 <img src="https://github.com/CMPUT301W21T05/KrowdTrialz/blob/main/doc/mockups/measurement_trial.png" width="300px" />
+
+
+## View Other User's Profile
+Elements
+  - This user's experiments
+  - Profile breifing
+
+<img src="https://github.com/CMPUT301W21T05/KrowdTrialz/blob/main/doc/mockups/viewOtherUser.png" width="300px" />
+
+## Publish Experiments (middle homescreen tab)
+- Description, region, minimum trials [Editable]
+- Type of trial radio boxes (Count, Binomial, Non-negative Integer, Measurement)
+- Geo-location required checkbox
+- If count, non-negative integer, or measurement selected:
+  * Name of measured variable entry field
+- If binomial trial selected:
+  * Name of positive and negative trial result entry fields
+- Publish/commit button
+
+The screens for each type of experiment are shown below:<br />
+Binomial trial:
+<img src="https://github.com/CMPUT301W21T05/KrowdTrialz/blob/main/doc/mockups/publishBinomial.png" width="300px" />
+Count:
+<img src="https://github.com/CMPUT301W21T05/KrowdTrialz/blob/main/doc/mockups/publishCount.png" width="300px" /><br />
+Integer:
+<img src="https://github.com/CMPUT301W21T05/KrowdTrialz/blob/main/doc/mockups/publishInteger.png" width="300px" />
+Measurement:
+<img src="https://github.com/CMPUT301W21T05/KrowdTrialz/blob/main/doc/mockups/publishMeasurement.png" width="300px" />
+
+## Search page
+Elements:
+- Search bar
+- Search button
+- List of experiments (is populated when search button is clicked)
+- Experiment description, owner username, and status (ended/open)
+
+No Query:
+<img src="https://github.com/CMPUT301W21T05/KrowdTrialz/blob/main/doc/mockups/searchNoQuery.png" width="300px" />
+Sample Query:
+<img src="https://github.com/CMPUT301W21T05/KrowdTrialz/blob/main/doc/mockups/searchSampleQuery.png" width="300px" />
