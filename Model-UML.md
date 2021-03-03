@@ -5,3 +5,5 @@
 
   - Remove experiments attribute from ExperimentController class
   - Rename ExperimentController to Database
+  - Create new class StatisticsExperiment that inherits from Experiment and is superclass to MeasurementExperiment and IntegerExperiment
+    -Handles all quartile, stdev, median, and mean calculations
