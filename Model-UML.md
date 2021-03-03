@@ -11,4 +11,4 @@
     - This method should take some sort of function as an argument
   - Change "created" attribute of Trial class to "creationTime"
   - Add methods to Database class:
-    - +generateID(id:String):
+    - +generateID():String
