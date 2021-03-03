@@ -9,3 +9,4 @@
     -Handles all quartile, stdev, median, and mean calculations
   - Add a method to Database to register a callback for when the database is updated
     - This method should take some sort of function as an argument
+  - Change "created" attribute of Trial class to "creationTime"
