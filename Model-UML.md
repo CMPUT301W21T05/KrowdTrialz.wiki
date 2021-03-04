@@ -14,3 +14,5 @@
   - Add methods to Database class:
     - +generateID():String
     - +addTrial(trial:Trial, experiment:Experiment)
+    - +getExperimentsByTerm(term:String):Collection<Experiment>
+  - Remove getExperimentsById() method from Database class
