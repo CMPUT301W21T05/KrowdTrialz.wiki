@@ -11,6 +11,7 @@
     - This method should take some sort of function as an argument
   - Change "created" attribute of Trial class to "creationTime"
   - Add "id" String attribute to User class
+  - Add "type" String attribute to Experiment class
   - Add methods to Database class:
     - +generateID():String
     - +addTrial(trial:Trial, experiment:Experiment)
