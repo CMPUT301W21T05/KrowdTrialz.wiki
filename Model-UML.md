@@ -13,3 +13,4 @@
   - Add "id" String attribute to User class
   - Add methods to Database class:
     - +generateID():String
+    - +addTrial(trial:Trial, experiment:Experiment)
