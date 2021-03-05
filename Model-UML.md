@@ -13,7 +13,7 @@
   - Change "id" attribute of Experiment class from Integer to String
   - Add "id" String attribute to User class
   - Add methods to Database class:
-    - +generateID():String
+    - +verifyID(localID:String, callback:GenerateIDCallback)
     - +addTrial(trial:Trial, experiment:Experiment)
     - +getExperimentsByTerm(term:String):Collection<Experiment>
     - +updateExperiment(experiment:Experiment)
