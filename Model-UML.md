@@ -15,4 +15,5 @@
     - +generateID():String
     - +addTrial(trial:Trial, experiment:Experiment)
     - +getExperimentsByTerm(term:String):Collection<Experiment>
+    - +updateExperiment(experiment:Experiment)
   - Remove getExperimentsById() method from Database class
