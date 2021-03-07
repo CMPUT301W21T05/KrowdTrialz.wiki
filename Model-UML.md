@@ -15,6 +15,7 @@
   - Add methods to Database class:
     - +verifyID(localID:String, callback:GenerateIDCallback)
     - +addTrial(trial:Trial, experiment:Experiment)
-    - +getExperimentsByTerm(term:String):Collection<Experiment>
+    - +getExperimentsBySearch(term:String):Collection<Experiment>
     - +updateExperiment(experiment:Experiment)
+    - +deleteExperiment(experiment:Experiment)
   - Remove getExperimentsById() method from Database class
