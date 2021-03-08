@@ -16,6 +16,7 @@
   - Add methods to Database class:
     - +verifyID(localID:String, callback:GenerateIDCallback)
     - +addTrial(trial:Trial, experiment:Experiment)
+  - add "status" attribute to Experiment class
     - +getExperimentsBySearch(term:String):Collection<Experiment>
     - +updateExperiment(experiment:Experiment)
     - +deleteExperiment(experiment:Experiment)
