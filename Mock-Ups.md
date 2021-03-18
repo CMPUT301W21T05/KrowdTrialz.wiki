@@ -185,7 +185,7 @@ The screens for each type of experiment are shown below:<br />
 Binomial trial:
 <img src="https://github.com/CMPUT301W21T05/KrowdTrialz/blob/main/doc/screenshots/publish_binomial_experiment.png" width="300px"/>
 Count:
-<img src="https://github.com/CMPUT301W21T05/KrowdTrialz/blob/main/doc/screenshots/publish_count_experiment.png" width="300px"/>
+<img src="https://github.com/CMPUT301W21T05/KrowdTrialz/blob/main/doc/screenshots/publish_count_experiment.png" width="300px"/><br />
 Integer:
 <img src="https://github.com/CMPUT301W21T05/KrowdTrialz/blob/main/doc/screenshots/publish_integer_experiment.png" width="300px"/>
 Measurement:
