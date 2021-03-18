@@ -12,7 +12,6 @@ Elements:
   - View map button
     * map dialog
 
-<img src="https://raw.githubusercontent.com/CMPUT301W21T05/KrowdTrialz/main/doc/mockups/experiment_details_non-owner.png" width="300px" />
 <img src="https://github.com/CMPUT301W21T05/KrowdTrialz/blob/main/doc/screenshots/experiment_details.png" width="300px"/>
 <img src="https://github.com/CMPUT301W21T05/KrowdTrialz/blob/main/doc/screenshots/experiment_details_stats.png" width="300px"/>
 <img src="https://github.com/CMPUT301W21T05/KrowdTrialz/blob/main/doc/screenshots/experiment_details_no_stats.png" width="300px"/>
@@ -35,7 +34,6 @@ Elements:
   - View map button
     * map dialog
 
-<img src="https://raw.githubusercontent.com/CMPUT301W21T05/KrowdTrialz/main/doc/mockups/experiment_details_owner.png" width="300px" />
 <img src="https://github.com/CMPUT301W21T05/KrowdTrialz/blob/main/doc/screenshots/experiment_details_owner.png" width="300px"/>
 
 ## View Contributors Page
@@ -44,7 +42,7 @@ Elements:
   - List of contributors
   - Check to ignore beside each name
 
-<img src="https://raw.githubusercontent.com/CMPUT301W21T05/KrowdTrialz/main/doc/mockups/view_contributors.png" width="300px" />
+<img src="https://github.com/CMPUT301W21T05/KrowdTrialz/blob/main/doc/screenshots/view_contributors.png" width="300px"/>
 
 ## Welcome Screen
 
@@ -102,7 +100,7 @@ Elements:
   - List of subscribed experiments
   - Experiment description, owner username, and status (ended/open)
 
-<img src="https://github.com/CMPUT301W21T05/KrowdTrialz/blob/main/doc/mockups/subscribed_experiments.png" width="300px" />
+<img src="https://github.com/CMPUT301W21T05/KrowdTrialz/blob/main/doc/screenshots/subscribed_experiments.png" width="300px"/>
 
 ## Count Experiment Trial Page
 
@@ -117,7 +115,7 @@ Elements
   - download button
   - Scan QR code button
 
-<img src="https://github.com/CMPUT301W21T05/KrowdTrialz/blob/main/doc/mockups/count_trial.png" width="300px" />
+<img src="https://github.com/CMPUT301W21T05/KrowdTrialz/blob/main/doc/screenshots/add_count_trial.png" width="300px"/>
 
 ## Binomial Experiment Trial Page
 
@@ -133,7 +131,7 @@ Elements
   - download button
   - Scan QR code button
 
-<img src="https://github.com/CMPUT301W21T05/KrowdTrialz/blob/main/doc/mockups/binomial_trial.png" width="300px" />
+<img src="https://github.com/CMPUT301W21T05/KrowdTrialz/blob/main/doc/screenshots/add_binomial_trial.png" width="300px"/>
 
 ## Non-negative Integer Experiment Trial Page
 
@@ -148,7 +146,7 @@ Elements
   - download button
   - Scan QR code button
 
-<img src="https://github.com/CMPUT301W21T05/KrowdTrialz/blob/main/doc/mockups/integer_trial.png" width="300px" />
+<img src="https://github.com/CMPUT301W21T05/KrowdTrialz/blob/main/doc/screenshots/add_integer_trial.png" width="300px"/>
 
 ## Measurement Experiment Trial Page
 
@@ -163,7 +161,7 @@ Elements
   - download button
   - Scan QR code button
 
-<img src="https://github.com/CMPUT301W21T05/KrowdTrialz/blob/main/doc/mockups/measurement_trial.png" width="300px" />
+<img src="https://github.com/CMPUT301W21T05/KrowdTrialz/blob/main/doc/screenshots/add_measurement_trial.png" width="300px"/>
 
 
 ## View Other User's Profile
@@ -185,13 +183,13 @@ Elements
 
 The screens for each type of experiment are shown below:<br />
 Binomial trial:
-<img src="https://github.com/CMPUT301W21T05/KrowdTrialz/blob/main/doc/mockups/publishBinomial.png" width="300px" />
+<img src="https://github.com/CMPUT301W21T05/KrowdTrialz/blob/main/doc/screenshots/publish_binomial_experiment.png" width="300px"/>
 Count:
-<img src="https://github.com/CMPUT301W21T05/KrowdTrialz/blob/main/doc/mockups/publishCount.png" width="300px" /><br />
+<img src="https://github.com/CMPUT301W21T05/KrowdTrialz/blob/main/doc/screenshots/publish_count_experiment.png" width="300px"/>
 Integer:
-<img src="https://github.com/CMPUT301W21T05/KrowdTrialz/blob/main/doc/mockups/publishInteger.png" width="300px" />
+<img src="https://github.com/CMPUT301W21T05/KrowdTrialz/blob/main/doc/screenshots/publish_integer_experiment.png" width="300px"/>
 Measurement:
-<img src="https://github.com/CMPUT301W21T05/KrowdTrialz/blob/main/doc/mockups/publishMeasurement.png" width="300px" />
+<img src="https://github.com/CMPUT301W21T05/KrowdTrialz/blob/main/doc/screenshots/publish_measurement_experiment.png" width="300px"/>
 
 ## Search page
 Elements:
@@ -201,6 +199,6 @@ Elements:
 - Experiment description, owner username, and status (ended/open)
 
 No Query:
-<img src="https://github.com/CMPUT301W21T05/KrowdTrialz/blob/main/doc/mockups/searchNoQuery.png" width="300px" />
+<img src="https://github.com/CMPUT301W21T05/KrowdTrialz/blob/main/doc/screenshots/search_no_query.png" width="300px"/>
 Sample Query:
-<img src="https://github.com/CMPUT301W21T05/KrowdTrialz/blob/main/doc/mockups/searchSampleQuery.png" width="300px" />
+<img src="https://github.com/CMPUT301W21T05/KrowdTrialz/blob/main/doc/screenshots/search_with_query.png" width="300px"/>
