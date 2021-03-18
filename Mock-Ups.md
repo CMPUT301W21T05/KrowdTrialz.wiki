@@ -13,6 +13,7 @@ Elements:
     * map dialog
 
 <img src="https://raw.githubusercontent.com/CMPUT301W21T05/KrowdTrialz/main/doc/mockups/experiment_details_non-owner.png" width="300px" />
+<img src="https://github.com/CMPUT301W21T05/KrowdTrialz/blob/main/doc/screenshots/experiment_details.png" width="300px"/>
 
 ## Experiment Details Screen (owner)
 
