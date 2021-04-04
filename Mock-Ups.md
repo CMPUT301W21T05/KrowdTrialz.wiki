@@ -76,7 +76,7 @@ Elements:
   - Question list
   - New question button
 
-<img src="https://github.com/CMPUT301W21T05/KrowdTrialz/blob/main/doc/mockups/Question_And_Answer.png" width="300px" />
+<img src="https://github.com/CMPUT301W21T05/KrowdTrialz/blob/main/doc/screenshots/Question_And_Answer.png" width="300px" />
 
 ## Question Details Page
 
@@ -84,7 +84,7 @@ Elements:
   - Question and replies
   - New question button
 
-<img src="https://github.com/CMPUT301W21T05/KrowdTrialz/blob/main/doc/mockups/Question_Details.png" width="300px" />
+<img src="https://github.com/CMPUT301W21T05/KrowdTrialz/blob/main/doc/screenshots/Question_Details.png" width="300px" />
 
 ## Ask Question Page
 
