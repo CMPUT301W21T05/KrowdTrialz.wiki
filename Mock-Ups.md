@@ -202,3 +202,8 @@ No Query:
 <img src="https://github.com/CMPUT301W21T05/KrowdTrialz/blob/main/doc/screenshots/search_no_query.png" width="300px"/>
 Sample Query:
 <img src="https://github.com/CMPUT301W21T05/KrowdTrialz/blob/main/doc/screenshots/search_with_query.png" width="300px"/>
+
+## Map Page
+Elements:
+ - Map
+<img src="https://github.com/CMPUT301W21T05/KrowdTrialz/blob/main/doc/screenshots/map_screen.png" width="300px"/>
