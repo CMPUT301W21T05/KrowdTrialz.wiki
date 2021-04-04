@@ -59,16 +59,7 @@ Elements:
   - Edit Profile Button
   - Profile Briefing 
 
-<img src="https://github.com/CMPUT301W21T05/KrowdTrialz/blob/main/doc/mockups/OwnedExperimentsTab-mockup.png" width="300px" />
-
-## Edit Owner Profile Fragment screen (From Owned Experiments screen)
-
-Elements:
-  - Edit name
-  - Edit username
-  - Edit email
-
-<img src="https://github.com/CMPUT301W21T05/KrowdTrialz/blob/main/doc/mockups/EditOwnerProfileFragment-mockup.png" width="300px" />
+<img src="https://github.com/CMPUT301W21T05/KrowdTrialz/blob/main/doc/screenshots/owner_details.png" width="300px" />
 
 ## Question and Answers Page
 
@@ -92,7 +83,7 @@ Elements:
   - Experiment you are asking question about
   - Ask question field
 
-<img src="https://github.com/CMPUT301W21T05/KrowdTrialz/blob/main/doc/mockups/Ask_Question.png" width="300px" />
+<img src="https://github.com/CMPUT301W21T05/KrowdTrialz/blob/main/doc/screenshots/ask_question.png" width="300px" />
 
 ## Subscribed Experiments Page (tab of homepage)
 
@@ -169,7 +160,7 @@ Elements
   - This user's experiments
   - Profile breifing
 
-<img src="https://github.com/CMPUT301W21T05/KrowdTrialz/blob/main/doc/mockups/viewOtherUser.png" width="300px" />
+<img src="https://github.com/CMPUT301W21T05/KrowdTrialz/blob/main/doc/screenshots/other_user_details.png" width="300px" />
 
 ## Publish Experiments (middle homescreen tab)
 - Description, region, minimum trials [Editable]
