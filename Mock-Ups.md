@@ -36,6 +36,21 @@ Elements:
 
 <img src="https://github.com/CMPUT301W21T05/KrowdTrialz/blob/main/doc/screenshots/experiment_details_owner.png" width="300px"/>
 
+## Generate QR Code Page
+
+Elements:
+  - Qr code image
+  - Download button
+
+<img src="https://github.com/CMPUT301W21T05/KrowdTrialz/blob/main/doc/screenshots/qr_code_generated.png" width="300px"/>
+
+## Camera Page
+
+Elements:
+  - Camera display
+
+<img src="https://github.com/CMPUT301W21T05/KrowdTrialz/blob/main/doc/screenshots/qr_code_camera.png" width="300px"/>
+
 ## View Contributors Page
 
 Elements:
