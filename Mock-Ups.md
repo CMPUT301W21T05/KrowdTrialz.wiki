@@ -177,6 +177,11 @@ Elements
 
 <img src="https://github.com/CMPUT301W21T05/KrowdTrialz/blob/main/doc/screenshots/other_user_details.png" width="300px" />
 
+## Publish Experiment Preview screen
+-Publish button
+
+<img src="https://github.com/CMPUT301W21T05/KrowdTrialz/blob/main/doc/screenshots/publish_prompt.png" width="300px"/>
+
 ## Publish Experiments (middle homescreen tab)
 - Description, region, minimum trials [Editable]
 - Type of trial radio boxes (Count, Binomial, Non-negative Integer, Measurement)
